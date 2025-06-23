@@ -1,0 +1,21 @@
+# Ignora a pasta do ambiente virtual (Virtual Environment)
+venv/
+.venv/
+env/
+.env/
+venv-front/
+
+# Ignora arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignora arquivos de configuração de IDEs e editores
+.vscode/
+.idea/
+*.swp
+
+# Ignora arquivos de dependências (se usar pip)
+pip-freeze.txt
+requirements.txt
